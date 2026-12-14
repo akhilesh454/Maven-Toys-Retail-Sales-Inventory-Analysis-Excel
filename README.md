@@ -135,4 +135,4 @@ Revenue and cost use `SUMX` + `RELATED` (units × price row by row). Definitions
 
 ## Author
 **Akhilesh Pradhan** · Data Analyst / Business Analyst
-LinkedIn: _[add link]_ · Email: _[add email]_
+LinkedIn:  www.linkedin.com/in/akhilesh-pradhan-ap454 · Email: akhileshpradhan45@gmail.com
